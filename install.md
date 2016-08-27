@@ -10,9 +10,11 @@
 
 ```bash
 cd /home/orangepi/FabKey/perl
-perl daemon.pl > log.txt &
+perl daemon.pl 2> log.txt &
 ```
 
 Есть один интересный нюанс. Perl буферизирует вывод в STDOUT, но не буферизирует STDERR. Чтобы выключить буферизацию, можно использовать волшебную палочку ``$|``, например:
 
 ```$| = 1;```
+
+Для чего нужна буферизация можно прочитать [здесь](http://perl.plover.com/FAQs/Buffering.html)
