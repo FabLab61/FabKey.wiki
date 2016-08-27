@@ -1,5 +1,5 @@
 Welcome to the FabKey wiki!
 
-[English]
+[English](en)
 
-[Russian]
+[Russian](ru)
