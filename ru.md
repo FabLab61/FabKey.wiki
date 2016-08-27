@@ -1,2 +1,2 @@
-[Step-by-step installation guide](first install)
+[Первичная установка](install)
 
