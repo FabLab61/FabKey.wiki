@@ -10,7 +10,7 @@
 | ------------- |:-------------:|
 | Ридер карточек внешний [Smartec ST-PR160EK](http://kupi-cctv.ru/product/smartec-st-pr160ek) | 1 050 |
 | Ридер карточек внутренний [Smartec ST-PR060MF](http://kupi-cctv.ru/product/smartec-st-pr060mf) | 850  |
-| Плата управления AC400 [Smartec ST-PR160EK](https://www.wallofsheep.com/collections/accx-products/products/ac400-open-access-v4-standard-assembled) | 12 000 (уже снято с производства) |
+| Плата управления [AC400](https://www.wallofsheep.com/collections/accx-products/products/ac400-open-access-v4-standard-assembled) | 12 000 (уже снято с производства) |
 | Электромеханический замок [Cisa 16215.35.0](http://kupi-cctv.ru/product/cisa-16215350) | 4 500 |
 | [RaspberryPi 3](https://www.modmypi.com/pis-and-peripherals-1139/raspberry-pi-3-model-b) | 4 000 |
 | Бесперебойный блок питания [FALCON EYE FE-1220](https://www.onlinetrade.ru/catalogue/aksessuary_k_sistemam_bezopasnosti_i_videonablyudeniya-c1975/falcon_eye/bespereboynyy_blok_pitaniya_falcon_eye_fe_1220_12v_2a-575293.html) | 890 |
