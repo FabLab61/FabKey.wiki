@@ -54,7 +54,7 @@
 | ------------- |:-------------:|
 | [RaspberryPi 3](https://www.modmypi.com/pis-and-peripherals-1139/raspberry-pi-3-model-b) | 4 000 |
 | [Модуль реле твердотельный](http://xn----7sbhgu4ahbanfnng.xn--p1ai/product/%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C-%D1%80%D0%B5%D0%BB%D0%B5%D0%B9%D0%BD%D1%8B%D0%B9-%D1%82%D0%B2%D0%B5%D1%80%D0%B4%D0%BE%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-1-%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB/) | 170 |
-| Электромеханический замок Smartec ST-DB525MT [FALCON EYE FE-2369](http://videoglaz.ru/zamok-vreznoy-elektromehanicheskiy/smartec/smartec-st-db525mt) | 4 700 |
+| Электромеханический замок Smartec ST-DB525MT либо [FALCON EYE FE-2369](http://videoglaz.ru/zamok-vreznoy-elektromehanicheskiy/smartec/smartec-st-db525mt) | 4 700 |
 | Доводчик [FALCON EYE FE-B2W](https://www.onlinetrade.ru/catalogue/aksessuary_k_sistemam_bezopasnosti_i_videonablyudeniya-c1975/falcon_eye/dovodchik_na_dver_falcon_eye_fe_b2w_belyy-624853.html) | 900 |
 | Бесперебойный блок питания [FALCON EYE FE-1220](https://www.onlinetrade.ru/catalogue/aksessuary_k_sistemam_bezopasnosti_i_videonablyudeniya-c1975/falcon_eye/bespereboynyy_blok_pitaniya_falcon_eye_fe_1220_12v_2a-575293.html) | 890 |
 | DC-DC преобразователь [MP2307DN](http://xn----7sbhgu4ahbanfnng.xn--p1ai/product/dc-dc-%D0%BF%D1%80%D0%B5%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C-mp1584en/) | 100 |
