@@ -67,9 +67,17 @@ docker exec -i CONTAINER_ID /bin/bash -c "export VAR1=VAL1 && export VAR2=VAL2 &
 
 Пины rpi по умолчанию
 
-## Список команд для botfather
+## Список команд для botfather (`/setcommands`)
 
+```
+open Open selected door
+users_in Show who inside (was checkined)
+checkin Make public check-in
+checkout Make public check-out
+admin Show all approval requests
+approve Add particular user to allowed users (better just forward message from /admin back to bot)
 
+```
 
 
 ## Подробности
