@@ -27,10 +27,26 @@ docker pull pavelsr/fabkey
 
 ## Деплоим
 
-docker run -v ${PWD}:/fabkey/data pavelsr/fabkey:armhf perl db.pl -a deploy_db -d data/skud.db
+```
+docker run -v ${PWD}:/fabkey/data pavelsr/fabkey perl db.pl -a demo_data -d data/skud.db
+```
+
+
+```
+docker run -v ${PWD}:/fabkey/data pavelsr/fabkey perl db.pl -a deploy_db -d data/skud.db
+docker run -v ${PWD}:/fabkey/data pavelsr/fabkey perl db.pl -a manage users insert telegram_username serikoff -d data/skud.db
+docker run -v ${PWD}:/fabkey/data perl db.pl -a manage doors insert name Main_door -d data/skud.db
+
+```
 
 ## Запускаем
 
+
+## Справка
+
+```
+docker run -v ${PWD}:/fabkey/data pavelsr/fabkey perl db.pl --help
+```
 
 
 ## Изменяем тестовый токен на продакшн
