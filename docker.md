@@ -76,7 +76,7 @@ checkin - Make public check-in
 checkout - Make public check-out
 admin - Show all approval requests
 approve - Add particular user to allowed users (better just forward message from /admin back to bot)
-
+addme - Send approval request
 ```
 
 
