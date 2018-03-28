@@ -67,6 +67,10 @@ docker exec -i CONTAINER_ID /bin/bash -c "export VAR1=VAL1 && export VAR2=VAL2 &
 
 Пины rpi по умолчанию
 
+## Список команд для botfather
+
+
+
 
 ## Подробности
 
@@ -75,3 +79,4 @@ https://github.com/pavelsr/FabKey/#running
 
 ## Разработчикам
 
+Какие файлы копируются в контейнер: https://github.com/pavelsr/FabKey/blob/master/perl/Dockerfile#L54
