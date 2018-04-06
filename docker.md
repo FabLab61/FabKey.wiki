@@ -41,13 +41,16 @@ docker run -v ${PWD}:/fabkey/data perl db.pl -a manage doors insert name Main_do
 
 # Запускаем
 
+```
+docker run -d --restart=always --name fabkey -e "FABKEY_BOT_TOKEN=<paste_your_token_here>" -e "FABKEY_DBI=dbi:SQLite:dbname=data/skud.db" --privileged -v ${PWD}:/fabkey/data pavelsr/fabkey
+```
+
 
 ## Справка
 
 ```
 docker run -v ${PWD}:/fabkey/data pavelsr/fabkey perl db.pl --help
 ```
-
 
 ## Изменяем тестовый токен на продакшн
 
