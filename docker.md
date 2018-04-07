@@ -45,6 +45,13 @@ docker run -v ${PWD}:/fabkey/data perl db.pl -a manage doors insert name Main_do
 docker run -d --restart=always --name fabkey -e "FABKEY_BOT_TOKEN=<paste_your_token_here>" -e "FABKEY_DBI=dbi:SQLite:dbname=data/skud.db" --privileged -v ${PWD}:/fabkey/data pavelsr/fabkey
 ```
 
+## Запускаем GUI для базы данных
+
+```
+docker run -p 3000:80 -v ${PWD}/skud.db:/root/skud.db pavelsr/yancy-fabkey-alpine
+```
+
+
 
 ## Справка
 
