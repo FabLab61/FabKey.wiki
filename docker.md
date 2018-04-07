@@ -28,6 +28,7 @@ docker pull pavelsr/fabkey
 ## Деплоим
 
 ```
+docker run -v ${PWD}:/fabkey/data pavelsr/fabkey perl db.pl -a deploy_db -d data/skud.db
 docker run -v ${PWD}:/fabkey/data pavelsr/fabkey perl db.pl -a demo_data -d data/skud.db
 ```
 
